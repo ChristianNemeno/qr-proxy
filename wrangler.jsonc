@@ -20,7 +20,7 @@
     {
       "binding": "DB",
       "database_name": "qr-proxy-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "59eb2a31-aec5-4656-82f4-689320f6e3ab",
       "migrations_dir": "migrations"
     }
   ],
