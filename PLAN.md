@@ -262,11 +262,11 @@ CREATE INDEX idx_scans_link_id_scanned_at ON scans(link_id, scanned_at DESC);
 
 When we build this together, we can go phase by phase and test as we go:
 
-- [ ] **Phase 1 — Scaffold & Config**: `package.json`, `wrangler.jsonc`, `tsconfig.json`, `vite.config.ts`, `vitest.config.ts`, `migrations/0001_init.sql`, `npm run types`, local D1 migration.
-- [ ] **Phase 2 — Core Worker Libraries**: `crypto.ts`, `validation.ts`, `ua.ts`, `html.ts`, `middleware/auth.ts`.
-- [ ] **Phase 3 — Worker Routes**: `auth.ts`, `links.ts`, `analytics.ts`, `redirect.ts`, `worker/index.ts`.
-- [ ] **Phase 4 — Automated Tests**: `auth.test.ts`, `links.test.ts`, `redirect.test.ts` running under `@cloudflare/vitest-plugin`.
-- [ ] **Phase 5 — React Dashboard UI**: `api.ts`, `qr.ts`, shared components, `AuthPage`, `DashboardPage`, `LinkEditorPage`, `AnalyticsPage`.
+- [x] **Phase 1 — Scaffold & Config**: `package.json`, `wrangler.jsonc`, `tsconfig.json`, `vite.config.ts`, `vitest.config.ts`, `migrations/0001_init.sql`, `npm run types`, local D1 migration.
+- [x] **Phase 2 — Core Worker Libraries**: `crypto.ts`, `validation.ts`, `ua.ts`, `html.ts`, `middleware/auth.ts`.
+- [x] **Phase 3 — Worker Routes**: `auth.ts`, `links.ts`, `analytics.ts`, `redirect.ts`, `worker/index.ts`.
+- [x] **Phase 4 — Automated Tests**: `auth.test.ts`, `links.test.ts`, `redirect.test.ts` running under `@cloudflare/vitest-plugin`.
+- [x] **Phase 5 — React Dashboard UI**: `api.ts`, `qr.ts`, shared components, `AuthPage`, `DashboardPage`, `LinkEditorPage`, `AnalyticsPage`.
 - [ ] **Phase 6 — Local Smoke Test**: verify multi-user isolation, PNG/SVG export, live target URL edit, pause/expiry pages, analytics charts, and PBKDF2 latency.
 - [ ] **Phase 7 — Production Deploy (`qr.nenome.online`)**: create D1 database, apply remote migrations, update `database_id`, deploy Worker + custom domain, verify live redirect & Workers Logs/Traces.
 
