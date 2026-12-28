@@ -268,7 +268,7 @@ When we build this together, we can go phase by phase and test as we go:
 - [x] **Phase 4 — Automated Tests**: `auth.test.ts`, `links.test.ts`, `redirect.test.ts` running under `@cloudflare/vitest-plugin`.
 - [x] **Phase 5 — React Dashboard UI**: `api.ts`, `qr.ts`, shared components, `AuthPage`, `DashboardPage`, `LinkEditorPage`, `AnalyticsPage`.
 - [ ] **Phase 6 — Local Smoke Test**: verify multi-user isolation, PNG/SVG export, live target URL edit, pause/expiry pages, analytics charts, and PBKDF2 latency.
-- [ ] **Phase 7 — Production Deploy (`qr.nenome.online`)**: create D1 database, apply remote migrations, update `database_id`, deploy Worker + custom domain, verify live redirect & Workers Logs/Traces.
+- [x] **Phase 7 — Production Deploy (`qr.nenome.online`)**: create D1 database, apply remote migrations, update `database_id`, deploy Worker + custom domain, verify live redirect & Workers Logs/Traces.
 
 ---
 
